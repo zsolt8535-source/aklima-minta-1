@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A-Klima Kft. – klíma és hűtéstechnika, Érd (minta)</title>
+<meta name="description" content="Klímaberendezések, ipari klíma és hűtéstechnika, napkollektorok, hőszivattyúk és légtechnika. A-Klima Kft., Érd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10222f; --muted:#52636f; --line:#e1eaf0; --soft:#f3f8fb;
+  --blue:#0b6fa8; --blue-d:#085884; --ice:#e4f2fa;
+  --head:76px; --pad:96px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:Figtree,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1 span{display:block}
+img.fel{filter:brightness(1.12) saturate(1.05)}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+p,li,figcaption,dd{text-wrap:pretty}
+h2{font-size:38px;font-weight:700}
+h3{font-size:21px;font-weight:700}
+.nw{white-space:nowrap}
+
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{height:var(--head);display:flex;align-items:center;gap:28px}
+.logo{font-family:Arial,Helvetica,sans-serif;font-style:italic;font-weight:700;color:var(--blue-d);font-size:21px;text-decoration:none;white-space:nowrap;letter-spacing:.01em}
+.logo b{font-size:30px}
+.logo small{font-size:16px;margin-left:5px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;text-decoration:none;border:1.5px solid var(--blue);white-space:nowrap}
+.btn-fill{background:var(--blue);color:#fff}
+.btn-fill:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.btn-line{color:var(--blue-d);background:#fff}
+.btn-line:hover{background:var(--ice)}
+header .btn{min-height:44px;padding:0 18px}
+.btn svg{width:18px;height:18px;flex:none}
+
+.hero{padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.eyebrow{color:var(--blue);font-weight:700;font-size:15px;margin-bottom:14px}
+h1{font-size:52px;font-weight:800}
+.lead{font-size:20px;color:var(--muted);margin-top:22px;max-width:33em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.note{margin-top:22px;display:flex;gap:10px;align-items:center;font-weight:600;font-size:16px}
+.note svg{width:22px;height:22px;color:var(--blue);flex:none}
+.hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.hero figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+
+.types{border-block:1px solid var(--line);background:var(--soft)}
+.types ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 34px;padding:20px 0;font-weight:600;font-size:16px;color:var(--blue-d)}
+
+section{scroll-margin-top:calc(var(--head) - var(--pad) + 32px)}
+.sec{padding:var(--pad) 0}
+.sec-soft{background:var(--soft)}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:18px}
+.sec-head .eyebrow{color:var(--blue);margin:0 0 10px;font-size:15px}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.card div{padding:22px 24px 26px}
+.card p{color:var(--muted);margin-top:10px;font-size:16px}
+.card-cta{background:var(--ice);border-color:var(--ice);justify-content:center}
+.card-cta div{padding:32px 28px}
+.card-cta p{color:var(--ink);margin-bottom:22px}
+
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+.steps li::before{content:counter(s);display:flex;width:40px;height:40px;border-radius:50%;background:var(--ice);color:var(--blue-d);font-weight:800;align-items:center;justify-content:center;margin-bottom:18px}
+.steps p{color:var(--muted);margin-top:8px;font-size:16px}
+
+.choose{margin-top:64px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px;border-top:1px solid #d3e1ea;padding-top:48px}
+.choose h3{font-size:26px}
+.choose > div > p{color:var(--muted);margin-top:12px}
+.choose dl > div{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px;padding:15px 0;border-bottom:1px solid #d3e1ea}
+.choose dl > div:first-child{padding-top:0}
+.choose dt{font-weight:700}
+.choose dd{color:var(--muted);font-size:16px}
+
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.gallery figcaption{font-size:15px;color:var(--muted);margin-top:10px}
+
+.brands{list-style:none;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.brands li{border:1px solid var(--line);background:#fff;border-radius:10px;min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;color:#33505f;font-size:16px;padding:6px}
+
+.contact{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:56px;align-items:start}
+.contact-list{margin-top:30px;border-top:1px solid var(--line)}
+.contact-list > div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.contact-list dt{color:var(--muted);font-size:15px}
+.contact-list dd{font-weight:600;font-size:19px;overflow-wrap:anywhere}
+.contact-list a{text-decoration:none}
+.contact-list .tel{font-size:28px;font-weight:800;white-space:nowrap}
+.prep{background:var(--ice);border-radius:14px;padding:34px}
+.prep h3{margin-bottom:8px}
+.prep ul{list-style:none;margin:16px 0 26px}
+.prep li{position:relative;padding:7px 0 7px 26px}
+.prep li::before{content:"";position:absolute;left:3px;top:15px;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.prep .btn{width:100%}
+
+footer{border-top:1px solid var(--line);padding:30px 0 34px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+footer a{color:var(--muted)}
+.minta{position:fixed;right:10px;bottom:10px;z-index:20;font-size:11px;font-weight:700;letter-spacing:.14em;color:#5c6f7b;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:5px;padding:3px 8px;pointer-events:none}
+
+@media (max-width:1020px){
+  .hero .wrap,.contact,.choose{grid-template-columns:minmax(0,1fr)}
+  .cards,.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .brands{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  :root{--head:64px;--pad:60px}
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  header .wrap{gap:12px}
+  .logo{font-size:18px}.logo b{font-size:25px}.logo small{font-size:14px;margin-left:3px}
+  header .btn{padding:0 14px;min-height:42px;font-size:15px}
+  .hero{padding:32px 0 44px}
+  .hero .wrap{gap:30px}
+  h1{font-size:34px}
+  h2{font-size:29px}
+  .lead{font-size:18px;margin-top:16px}
+  .actions{margin-top:24px;gap:10px}
+  .actions .btn{width:100%}
+  .types ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;padding:18px 0;font-size:15px}
+  .sec-head{margin-bottom:28px}
+  .cards,.steps{grid-template-columns:minmax(0,1fr);gap:16px}
+  .gallery{gap:18px 12px}
+  .gallery figcaption{font-size:13.5px;line-height:1.4;margin-top:7px}
+  .brands{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .brands li{min-height:50px}
+  .choose{margin-top:40px;padding-top:34px;gap:26px}
+  .choose dl > div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .contact{gap:32px}
+  .contact-list > div{grid-template-columns:minmax(0,1fr);gap:2px;padding:14px 0}
+  .prep{padding:26px 22px}
+  footer .wrap{flex-direction:column}
+  footer{padding-bottom:52px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* több nézet */
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fomenu{margin-left:auto;display:flex;gap:18px}
+.fomenu a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
+.fomenu a:hover,.fomenu a[aria-current]{color:var(--blue)}
+.fomenu a[aria-current]{font-weight:700}
+.menugomb{display:none}
+header .wrap{max-width:1300px;gap:22px}
+.oldal{padding:48px 0 var(--pad)}
+h1.oldalcim{font-size:38px;font-weight:700}
+.alcim{font-size:28px;margin:56px 0 20px}
+.oldal .sec-head + .alcim{margin-top:0}
+.halk,.arnote{font-size:14px;color:var(--muted)}
+.arnote{margin-top:18px}
+.tovabb{margin-top:28px}
+.choose{margin-top:48px}
+.oldal .choose{margin-top:0;border-top:0;padding-top:0}
+input,select,textarea,button{font:inherit;color:var(--ink)}
+input:not([type=checkbox]),select,textarea{width:100%;min-width:0;min-height:46px;border:1px solid #c5d6e0;border-radius:8px;background:#fff;padding:9px 12px;font-size:16px}
+:focus-visible{outline:3px solid #7cc4ea;outline-offset:2px}
+button.btn{cursor:pointer}
+.mezo{display:block;min-width:0}
+.mezo > span{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.link{background:none;border:0;padding:6px 0;color:var(--blue);font-weight:600;cursor:pointer;text-decoration:underline;justify-self:start}
+
+p,li,figcaption,summary,dd,.mezo > span,.szoveg{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+.zaro{background:var(--ice);padding:48px 0}
+.zaro .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.zaro h2{font-size:28px}
+.zaro p{margin-top:6px}
+.zaro-gombok{display:flex;gap:12px;flex-wrap:wrap}
+.gyors{background:var(--ice);padding:34px 0}
+.gyors .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.gyors h2{font-size:28px}
+.gyors p{margin-top:6px;font-size:16px}
+.gyors form{display:flex;gap:12px}
+.gyors input{min-height:50px}
+
+.kereso{display:grid;grid-template-columns:270px minmax(0,1fr);gap:36px;align-items:start}
+.szuro{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:16px}
+.szurok{display:grid;gap:16px}
+.szurogomb{display:none}
+.armezok{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.armezok select{padding-inline:6px}
+.pipa{display:flex;gap:10px;align-items:center;font-size:15px}
+.pipa input{width:20px;height:20px;accent-color:var(--blue)}
+.talalat-fej{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:16px}
+.talalat-fej p{font-weight:700}
+.rendez{display:flex;gap:10px;align-items:center;font-size:14px}
+.rendez select{width:auto}
+.talalatok{list-style:none;display:grid;gap:12px}
+.talalatok.ketto{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gep a{display:grid;grid-template-columns:128px minmax(0,1fr) auto;gap:20px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:14px 18px 14px 14px;text-decoration:none;color:var(--ink);background:#fff;height:100%}
+.gep a:hover{border-color:var(--blue)}
+.gep img{width:128px;height:96px;object-fit:contain}
+.gep h3{font-size:17px;overflow-wrap:anywhere}
+.resz{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+@media (max-width:380px){.tabla table{font-size:12px}.tabla td{padding-right:5px}}
+.gep .marka{font-size:14px;font-weight:700;color:var(--blue);display:block}
+.gep .jellemzo{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:6px;font-size:14px;color:var(--muted)}
+.gep .jellemzo b{color:var(--ink);font-weight:600}
+.gep .arh{text-align:right;white-space:nowrap}
+.gep .arh strong{display:block;font-size:19px}
+.gep .arh small{display:block;font-size:13px;color:var(--muted)}
+.gep .arh span{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:var(--blue)}
+.jelveny{display:inline-block;background:var(--ice);color:var(--blue-d);border-radius:5px;font-size:12px;font-weight:700;padding:1px 8px;margin-left:8px}
+.ures{border:1px dashed #c5d6e0;border-radius:12px;padding:28px;text-align:center}
+
+.vissza{display:inline-block;margin-bottom:24px;font-weight:600;text-decoration:none}
+.lap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}
+.lap-kep{border:1px solid var(--line);border-radius:14px;padding:24px}
+.lap-kep img{width:100%;max-height:400px;object-fit:contain}
+.lap h1{font-size:30px;overflow-wrap:anywhere}
+.lap .arnagy{font-size:28px;font-weight:800;margin:18px 0 2px}
+.lap .btn{margin-top:20px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:9px 12px 9px 0;text-align:left;vertical-align:top}
+.adatok th{font-weight:500;color:var(--muted);width:45%}
+.adatok td{font-weight:600}
+.lap-also{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:48px}
+.lap-also h2{font-size:24px;margin-bottom:14px}
+.funkciok{padding-left:20px}
+.funkciok li{padding:4px 0}
+
+.termekek{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;margin-top:14px}
+.termek{border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+.termek > img{width:100%;height:200px;object-fit:contain;margin-bottom:14px}
+.termek h3{font-size:18px}
+.termek details{margin-top:12px}
+summary{cursor:pointer;font-weight:700;color:var(--blue)}
+.szoveg{font-size:15px;overflow-wrap:break-word}
+.szoveg p,.szoveg ul,.szoveg ol{margin-top:10px}
+.szoveg ul,.szoveg ol{padding-left:20px}
+.tabla{overflow-x:auto;margin-top:10px}
+.tabla table{font-size:13.5px}
+.tabla td{padding-right:8px}
+
+.katalogusok{columns:3;column-gap:20px}
+.kmarka{break-inside:avoid;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:20px;scroll-margin-top:calc(var(--head) + 24px)}
+.kmarka h2{font-size:21px;margin-bottom:6px}
+.kmarka ul{list-style:none}
+.kmarka li + li{border-top:1px solid var(--line)}
+.kmarka a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;text-decoration:none;font-size:15px;overflow-wrap:anywhere}
+.kmarka a span:last-child{font-size:12px;font-weight:700;color:var(--muted);align-self:center}
+
+.tanacsok{margin-top:48px;max-width:780px}
+.tanacsok details{border-bottom:1px solid var(--line);padding:18px 0}
+.tanacsok summary{font-size:19px;color:var(--ink)}
+.tanacsok .szoveg{font-size:16px}
+
+.fulek{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.fulek button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:9px 18px;font-weight:600;cursor:pointer}
+.fulek button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.brands a{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;text-decoration:none;color:inherit}
+.brands li{padding:0}
+.brands li:hover{border-color:var(--blue)}
+
+.urlap{background:var(--ice);border-radius:14px;padding:30px}
+.urlap h2{font-size:26px}
+.urlap-racs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:18px 0 20px}
+.urlap .teljes{grid-column:1/-1}
+.urlap .btn{width:100%}
+.kesz{margin-top:16px;background:#fff;border-radius:8px;padding:14px 16px;font-weight:600;font-size:15px}
+
+@media (max-width:1240px){
+  .fomenu{display:none;position:absolute;left:0;right:0;top:var(--head);background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:6px 32px 14px;max-height:calc(100vh - var(--head));overflow-y:auto}
+  .fomenu.nyitva{display:flex}
+  .fomenu a{font-size:17px;padding:11px 0}
+  header .btn{margin-left:auto}
+  .menugomb{display:block;min-height:44px;border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:0 14px;font-weight:700;cursor:pointer}
+}
+@media (max-width:1020px){
+  .gyors .wrap,.lap,.lap-also{grid-template-columns:minmax(0,1fr)}
+  .gyors .wrap{gap:18px}
+  .kereso{grid-template-columns:minmax(0,1fr);gap:20px}
+  .szuro{grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px}
+  .szurogomb{display:inline-flex;min-height:46px;padding:0 16px}
+  .szurok{display:none;grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .szurok.nyitva{display:grid}
+  .termekek,.talalatok.ketto{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .talalatok.ketto{grid-template-columns:minmax(0,1fr)}
+  .katalogusok{columns:2}
+}
+@media (max-width:640px){
+  header .wrap{max-width:none;gap:8px}
+  header .btn{width:44px;padding:0}
+  header .btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .fomenu{padding-inline:18px}
+  .oldal{padding:30px 0 var(--pad)}
+  h1.oldalcim{font-size:29px}
+  .alcim{font-size:23px;margin:40px 0 14px}
+  .gyors form{flex-direction:column;gap:10px}
+  .szurok{grid-template-columns:minmax(0,1fr)}
+  .talalat-fej{flex-direction:column;align-items:stretch;gap:8px}
+  .rendez select{width:100%;flex:1}
+  .gep a{grid-template-columns:88px minmax(0,1fr);gap:10px 14px;padding:14px;align-items:start}
+  .gep img{width:88px;height:70px}
+  .gep .arh{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;text-align:left;border-top:1px solid var(--line);padding-top:10px}
+  .gep .arh span{margin:0 0 0 auto}
+  .lap h1{font-size:24px}
+  .lap .btn{width:100%}
+  .lap-kep{padding:14px}
+  .lap-also{gap:36px;margin-top:36px}
+  .termekek{grid-template-columns:minmax(0,1fr)}
+  .katalogusok{columns:1}
+  .urlap{padding:22px 18px}
+  .urlap-racs{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#klimakereso" aria-label="A-Klima Kft. – az oldal eleje"><b>A</b>-KLIMA<small>Kft.</small></a>
+    <nav id="menu" class="fomenu" aria-label="Főmenü">
+      <a href="#klimakereso">Klímák</a>
+      <a href="#akciok">Akciók</a>
+      <a href="#katalogusok">Katalógusok</a>
+      <a href="#tanacsok">Tanácsok</a>
+      <a href="#egyeb">Egyéb termékek</a>
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#referenciak">Referenciák</a>
+      <a href="#kapcsolat">Elérhetőség</a>
+    </nav>
+    <a class="btn btn-line" href="tel:+36702436998"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span>+36 70 243 6998</span></a>
+    <button class="menugomb" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+  </div>
+</header>
+
+<main id="eleje">
+<div class="view" data-view="klimakereso">
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">A-Klima Kft. · Érd</p><h1 class="oldalcim">Klímák, amelyekkel foglalkozunk</h1><p>Keressen gyártó, típus vagy ár szerint. Online rendelés nincs.</p></div>
+    <div class="kereso">
+      <form id="szuro" class="szuro" onsubmit="return false">
+        <label class="mezo mezo-q"><span>Márka vagy típus</span><input type="search" name="q" placeholder="pl. RAS-25 vagy Gree" autocomplete="off"></label>
+        <button type="button" class="btn btn-line szurogomb" aria-expanded="false" aria-controls="szurok">Szűrők</button>
+        <div class="szurok" id="szurok">
+          <label class="mezo"><span>Gyártó</span><select name="gyarto"><option value="">Minden gyártó</option></select></label>
+          <label class="mezo"><span>Kivitel</span><select name="kivitel"><option value="">Minden kivitel</option></select></label>
+          <label class="mezo"><span>Inverteres</span><select name="inverteres"><option value="">Mindegy</option></select></label>
+          <label class="mezo"><span>Energiaosztály</span><select name="energia"><option value="">Mindegy</option></select></label>
+          <div class="armezok">
+            <label class="mezo"><span>Nettó ár ettől</span><select name="artol"></select></label>
+            <label class="mezo"><span>eddig</span><select name="arig"></select></label>
+          </div>
+          <label class="pipa"><input type="checkbox" name="akcios"> Csak az&nbsp;akciós készülékek</label>
+          <button type="reset" class="link">Szűrők törlése</button>
+        </div>
+      </form>
+      <div>
+        <div class="talalat-fej">
+          <p id="darab" role="status"></p>
+          <label class="rendez"><span>Rendezés</span>
+            <select id="rendez">
+              <option value="gyarto">Gyártó szerint</option>
+              <option value="ar">Ár: olcsóbb elöl</option>
+              <option value="ar-le">Ár: drágább elöl</option>
+              <option value="telj">Teljesítmény: kisebb elöl</option>
+              <option value="zaj">Zajszint: csendesebb elöl</option>
+            </select>
+          </label>
+        </div>
+        <ul id="talalatok" class="talalatok"></ul>
+        <p class="arnote">Az&nbsp;árak a&nbsp;mostani oldalról átvett adatok, frissítendők.</p>
+      </div>
+    </div>
+  </div></section>
+</div>
+<div class="view" data-view="szolgaltatasok" hidden>
+  <section class="oldal">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Szolgáltatások</p>
+        <h1 class="oldalcim">Szolgáltatásaink</h1>
+        <p>Lakásba, irodába, üzletbe és&nbsp;üzemi környezetbe. Klímatípusok: split, multi split, mennyezeti, parapet, légcsatornás, kazettás, ablakklíma és&nbsp;mobil klíma.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img class="fel" src="img/split-belteri.jpg" width="640" height="480" loading="lazy" alt="Oldalfali klíma beltéri egység a falon">
+          <div><h3>Split klíma szerelés</h3><p>Egy vagy több beltéri egységgel. Oldalfali, kazettás, parapet és&nbsp;légcsatornás kivitelben.</p></div>
+        </article>
+        <article class="card">
+          <img src="img/kulteri-bekotes.jpg" width="640" height="480" loading="lazy" alt="Bekötött klíma kültéri egység">
+          <div><h3>Klíma karbantartás</h3><p>Rendszeres karbantartás, beltéri egységenként elszámolva, hogy a&nbsp;készülék megbízhatóan működjön.</p></div>
+        </article>
+        <article class="card">
+          <img src="img/ipari-hutes.jpg" width="640" height="480" loading="lazy" alt="Ipari hűtőberendezés hat ventilátorral">
+          <div><h3>Ipari klíma és&nbsp;hűtés</h3><p>Folyadékhűtők, fan-coilok, aggregátorok, hűtőpultok és&nbsp;hűtőkamrák: telepítés, karbantartás, javítás, forgalmazás.</p></div>
+        </article>
+        <article class="card">
+          <img src="img/napkollektor.jpg" width="640" height="480" loading="lazy" alt="Vákuumcsöves napkollektorok cserepes tetőn">
+          <div><h3>Napkollektor és&nbsp;hőszivattyú</h3><p>Megújuló energiával működő rendszerek telepítése, karbantartása, javítása és&nbsp;forgalmazása.</p></div>
+        </article>
+        <article class="card">
+          <img class="fel" src="img/legtechnika.jpg" width="640" height="480" loading="lazy" alt="Szerelt légtechnikai csővezeték a mennyezet alatt">
+          <div><h3>Légtechnika</h3><p>Légcsatornás megoldások és&nbsp;hővisszanyerős szellőztetés.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</div>
+<div class="view" data-view="gep" hidden>
+  <section class="oldal"><div class="wrap" id="adatlap"></div></section>
+</div>
+<div class="view" data-view="akciok" hidden>
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Akciók és&nbsp;újdonságok</p><h1 class="oldalcim">Akciós készülékek</h1></div>
+    <ul id="akcioslista" class="talalatok ketto"></ul>
+    <p class="arnote">Az&nbsp;árak a&nbsp;mostani oldalról átvett adatok, frissítendők.</p>
+    <h2 class="alcim">Akciós egyéb termékek</h2>
+    <div id="akcegyeb" class="termekek"></div>
+    <h2 class="alcim">Újdonságok</h2>
+    <p class="halk">A&nbsp;mostani oldalról átvett leírások, frissítendők.</p>
+    <div id="ujdonsagok" class="termekek"></div>
+  </div></section>
+</div>
+<div class="view" data-view="katalogusok" hidden>
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Gyártói katalógusok</p><h1 class="oldalcim">Letölthető katalógusok</h1><p>Válasszon márkát, és&nbsp;nyissa meg a&nbsp;gyártó katalógusát (PDF).</p></div>
+    <div id="katalista" class="katalogusok"></div>
+  </div></section>
+</div>
+<div class="view" data-view="tanacsok" hidden>
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Tanácsok</p><h1 class="oldalcim">Vásárlási tanácsok</h1></div>
+      <div class="choose">
+        <div>
+          <h3>Mit nézünk meg a&nbsp;választás előtt?</h3>
+          <p>Az&nbsp;alapterület csak irányérték. A&nbsp;jó készülékhez több szempont kell.</p>
+        </div>
+        <dl>
+          <div><dt>Hűtési teljesítmény</dt><dd>Ablakfelületek, árnyékolás, tájolás, belső hőfejlődés és&nbsp;az&nbsp;épület szerkezete.</dd></div>
+          <div><dt>Helyi adottságok</dt><dd>Hová kerülhet a&nbsp;kültéri egység, zajszint, vezetékhossz,&nbsp;kondenzvíz-elvezetés.</dd></div>
+          <div><dt>Beltéri egység</dt><dd>Melyik kivitel illik a&nbsp;helyiséghez.</dd></div>
+          <div><dt>Mono vagy multi</dt><dd>Beltéri egységenként külön kültéri, vagy egy kültérihez több beltéri.</dd></div>
+          <div><dt>Ár és&nbsp;minőség</dt><dd>A&nbsp;klímát hosszú távra veszi, ezért nem csak a&nbsp;vételár számít.</dd></div>
+        </dl>
+      </div>
+
+    <div id="tanacslista" class="tanacsok"></div>
+  </div></section>
+</div>
+<div class="view" data-view="egyeb" hidden>
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Egyéb termékek</p><h1 class="oldalcim">Napkollektor, hőszivattyú, folyadékhűtő</h1></div>
+    <nav class="fulek" id="egyebful" aria-label="Termékcsoportok"></nav>
+    <div id="egyeblista" class="termekek"></div>
+    <p class="arnote">Az&nbsp;árak a&nbsp;mostani oldalról átvett adatok, frissítendők.</p>
+  </div></section>
+</div>
+<div class="view" data-view="referenciak" hidden>
+  <section class="oldal"><div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Referenciák</p><h1 class="oldalcim">Elvégzett munkáink</h1><p>Saját fotók a&nbsp;szereléseinkről.</p></div>
+<h2 class="alcim">Beltéri egységek</h2>
+<div class="gallery">
+<figure><img class="fel" src="img/ref-belteri-kek-fal.jpg" width="640" height="480" loading="lazy" alt="Fehér beltéri egység kék falon, ajtó felett"><figcaption>Beltéri egység ajtó felett</figcaption></figure>
+<figure><img class="fel" src="img/ref-kazettas.jpg" width="640" height="480" loading="lazy" alt="Kazettás klíma álmennyezetben"><figcaption>Álmennyezeti kazettás</figcaption></figure>
+<figure><img class="fel" src="img/bel-nappali.jpg" loading="lazy" alt="Egység nappaliban"><figcaption>Egység nappaliban</figcaption></figure>
+<figure><img class="fel" src="img/bel-falipolc.jpg" loading="lazy" alt="Egység polc felett"><figcaption>Egység polc felett</figcaption></figure>
+<figure><img class="fel" src="img/bel-hangulatfeny.jpg" loading="lazy" alt="Fekete előlapos egység"><figcaption>Fekete előlapos egység</figcaption></figure>
+<figure><img class="fel" src="img/bel-fekete.jpg" loading="lazy" alt="Beltéri egység kijelzővel"><figcaption>Beltéri egység kijelzővel</figcaption></figure>
+<figure><img class="fel" src="img/bel-kepkeret.jpg" loading="lazy" alt="Képkeretes egység"><figcaption>Képkeretes egység</figcaption></figure>
+<figure><img class="fel" src="img/bel-sarga-fal.jpg" loading="lazy" alt="Egység sarokban"><figcaption>Egység sarokban</figcaption></figure>
+</div>
+<h2 class="alcim">Kültéri egységek</h2>
+<div class="gallery">
+<figure><img src="img/hero-teto-egysegek.jpg" loading="lazy" alt="Egységek lapostetőn"><figcaption>Egységek lapostetőn</figcaption></figure>
+<figure><img src="img/ref-hazfalon.jpg" width="640" height="480" loading="lazy" alt="Kültéri egység családi ház falán"><figcaption>Kültéri egység házfalon</figcaption></figure>
+<figure><img src="img/ref-tetore-szerelt.jpg" width="640" height="480" loading="lazy" alt="Két kültéri egység acélkereten, lapostetőn"><figcaption>Tetőre szerelt egységek</figcaption></figure>
+<figure><img src="img/kul-tetoterasz.jpg" loading="lazy" alt="Multi kültéri egység tetőn"><figcaption>Multi kültéri egység tetőn</figcaption></figure>
+<figure><img src="img/kul-lapostetn.jpg" loading="lazy" alt="Két egység tartólábon"><figcaption>Két egység tartólábon</figcaption></figure>
+<figure><img src="img/kul-tetosor.jpg" loading="lazy" alt="Egységsor acélkereten"><figcaption>Egységsor acélkereten</figcaption></figure>
+<figure><img class="fel" src="img/kul-ot-egyseg.jpg" loading="lazy" alt="Öt egység egy falon"><figcaption>Öt egység egy falon</figcaption></figure>
+<figure><img class="fel" src="img/kul-udvar.jpg" loading="lazy" alt="Kültéri egységek udvaron"><figcaption>Kültéri egységek udvaron</figcaption></figure>
+<figure><img src="img/kul-uzlet.jpg" loading="lazy" alt="Egységek üzlet falán"><figcaption>Egységek üzlet falán</figcaption></figure>
+</div>
+<h2 class="alcim">Egyéb berendezések</h2>
+<div class="gallery">
+<figure><img class="fel" src="img/ref-uszoda.jpg" width="640" height="480" loading="lazy" alt="Fali berendezés beltéri úszómedence mellett"><figcaption>Uszodai páramentesítés</figcaption></figure>
+<figure><img src="img/ref-hutopultok.jpg" width="640" height="480" loading="lazy" alt="Üvegajtós hűtőszekrénysor üzletben"><figcaption>Üzleti hűtőberendezések</figcaption></figure>
+<figure><img src="img/egy-napkollektor.jpg" loading="lazy" alt="Napkollektorok tetőn"><figcaption>Napkollektorok tetőn</figcaption></figure>
+<figure><img class="fel" src="img/egy-gepeszet.jpg" loading="lazy" alt="Folyadékhűtő gépházban"><figcaption>Folyadékhűtő gépházban</figcaption></figure>
+<figure><img class="fel" src="img/egy-hutokamra.jpg" loading="lazy" alt="Hűtőkamra"><figcaption>Hűtőkamra</figcaption></figure>
+<figure><img src="img/egy-tetogep.jpg" loading="lazy" alt="Berendezés lapostetőn"><figcaption>Berendezés lapostetőn</figcaption></figure>
+<figure><img class="fel" src="img/egy-legcsatorna.jpg" loading="lazy" alt="Légcsatorna a tetőtérben"><figcaption>Légcsatorna a&nbsp;tetőtérben</figcaption></figure>
+<figure><img class="fel" src="img/egy-tetoberendezes.jpg" loading="lazy" alt="Kültéri berendezések sora"><figcaption>Kültéri berendezések sora</figcaption></figure>
+</div>
+
+  </div></section>
+</div>
+<div class="view" data-view="kapcsolat" hidden>
+  <section class="oldal">
+    <div class="wrap contact">
+      <div>
+        <div class="sec-head" style="margin-bottom:0">
+          <p class="eyebrow">A-Klima Kft.</p>
+          <h1 class="oldalcim">Elérhetőség</h1>
+        </div>
+        <dl class="contact-list">
+          <div><dt>Telefon</dt><dd><a class="tel" href="tel:+36702436998">+36 70 243 6998</a></dd></div>
+          <div><dt>E-mail</dt><dd><a href="mailto:info@a-klima.hu">info@a-klima.hu</a></dd></div>
+          <div><dt>Cím</dt><dd>Érd, Ipartelep</dd></div>
+        </dl>
+      </div>
+      <form class="urlap" id="urlap" novalidate>
+        <h2>Ajánlatkérés</h2>
+        <p class="halk">Mintaűrlap: nem küld el semmit.</p>
+        <div class="urlap-racs">
+          <label class="mezo"><span>Név</span><input name="nev" autocomplete="name"></label>
+          <label class="mezo"><span>Telefonszám</span><input name="telefon" type="tel" autocomplete="tel"></label>
+          <label class="mezo teljes"><span>E-mail cím</span><input name="email" type="email" autocomplete="email"></label>
+          <label class="mezo teljes"><span>Választott berendezés</span><input name="berendezes"></label>
+          <label class="mezo teljes"><span>Telepítés címe</span><input name="cim" autocomplete="street-address"></label>
+          <label class="mezo teljes"><span>Helyiség leírása (terület, tájolás, ablakok, tetőtér)</span><textarea name="leiras" rows="4"></textarea></label>
+          <label class="mezo teljes"><span>Hogyan keressük vissza?</span><select name="mod"><option>Telefonon</option><option>E-mailben</option></select></label>
+        </div>
+        <button class="btn btn-fill" type="submit">Ajánlatot kérek</button>
+        <p class="kesz" id="kesz" role="status" hidden>Ez egy minta: az&nbsp;űrlap nem küldött el semmit. A&nbsp;kész oldalon az&nbsp;üzenet az&nbsp;Önök e-mail címére érkezik.</p>
+      </form>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© A-Klima Kft. · Érd, Ipartelep</div>
+    <div>Minta: látványterv, nem a&nbsp;cég hivatalos oldala.</div>
+    <div>Készítette: Klima Zsolt · <a href="https://onlinekatapultstudio.hu" target="_blank" rel="noopener">onlinekatapultstudio.hu</a></div>
+  </div>
+</footer>
+<div class="minta" aria-hidden="true">MINTA</div>
+
+<script src="adat/adat.js"></script>
+<script src="adat/tartalom.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
